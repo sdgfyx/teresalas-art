@@ -345,7 +345,7 @@
         },
         {
           "title": "Visiones",
-          "obra": "data/obras/Visiones.json"
+          "obra": "data/obras/visiones.json"
         }
       ]
     },
@@ -367,7 +367,8 @@
           "obra": "data/obras/pintura-no-te-rindas.json"
         },
         {
-          "title": "Nostalgia"
+          "title": "Nostalgia",
+          "obra": "data/obras/nostalgia.json"
         },
         {
           "title": "Ni con el Pétalo de una Rosa"
