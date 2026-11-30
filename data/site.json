@@ -344,7 +344,7 @@
         },
         {
           "title": "Visiones",
-          "obra": "data/obras/Visiones-.json"
+          "obra": "data/obras/Visiones.json"
         }
       ]
     },
@@ -359,7 +359,7 @@
         },
         {
           "title": "El Muxe",
-          "obra": "data/obras/-.json"
+          "obra": "data/obras/el-muxe.json"
         },
         {
           "title": "No te rindas",
@@ -382,7 +382,7 @@
         },
         {
           "title": "Las Coronelas",
-          "obra": "data/obras/--1.json"
+          "obra": "data/obras/las-coronelas.json"
         }
       ]
     },
