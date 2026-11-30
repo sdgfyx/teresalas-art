@@ -375,6 +375,10 @@
         },
         {
           "title": "Y Seguimos Jugando"
+        },
+        {
+          "title": "Las Coronelas",
+          "obra": "data/obras/--1.json"
         }
       ]
     },
