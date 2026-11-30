@@ -32,7 +32,7 @@
       "evento": "El Imaginario de Cri Cri",
       "lugar": "Museo Casa del Caballero Águila, San Pedro Cholula, Puebla",
       "images": [
-        "images/escultura/004-la-patita/expos/004-2025-mx-pue-expo-de-arte-01.jpg"
+        "images/2025-08-16-001-2.jpg"
       ]
     },
     {
@@ -46,9 +46,9 @@
         "images/escultura/004-la-patita/expos/004-2025-mx-monterrey-exposicion-colectiva-de-arte-03.jpg",
         "images/escultura/004-la-patita/expos/004-2025-mx-monterrey-exposicion-colectiva-de-arte-04.jpg",
         "images/escultura/004-la-patita/expos/004-2025-mx-monterrey-exposicion-colectiva-de-arte-05.jpg",
-        "images/escultura/004-la-patita/expos/004-2025-mx-monterrey-exposicion-colectiva-de-arte-06.jpg",
-        "images/escultura/004-la-patita/expos/004-2025-mx-monterrey-exposicion-colectiva-de-arte-07.jpg"
-      ]
+        "images/escultura/004-la-patita/expos/004-2025-mx-monterrey-exposicion-colectiva-de-arte-06.jpg"
+      ],
+      "flyer": "images/2025-07-19-001.jpg"
     },
     {
       "anno": "2025",
@@ -63,9 +63,9 @@
         "images/escultura/004-la-patita/expos/004-2025-mx-guadalupe-exposicion-de-arte-05.jpg",
         "images/escultura/004-la-patita/expos/004-2025-mx-guadalupe-exposicion-de-arte-06.jpg",
         "images/escultura/004-la-patita/expos/004-2025-mx-guadalupe-exposicion-de-arte-07.jpg",
-        "images/escultura/004-la-patita/expos/004-2025-mx-guadalupe-exposicion-de-arte-08.jpg",
-        "images/escultura/004-la-patita/expos/004-2025-mx-guadalupe-exposicion-de-arte-09.jpg"
-      ]
+        "images/escultura/004-la-patita/expos/004-2025-mx-guadalupe-exposicion-de-arte-08.jpg"
+      ],
+      "flyer": "images/2025-04-03-001.jpg"
     },
     {
       "anno": "2025",
@@ -73,10 +73,10 @@
       "evento": "El Imaginario de Cri Cri",
       "lugar": "Museo de Arte Contemporáneo, Santiago, NL",
       "images": [
-        "images/escultura/004-la-patita/expos/004-2025-mx-santiago-expo-de-arte-01.jpg",
         "images/escultura/004-la-patita/expos/004-2025-mx-santiago-expo-de-arte-02.jpg",
         "images/escultura/004-la-patita/expos/004-2025-mx-santiago-expo-de-arte-03.jpg"
-      ]
+      ],
+      "flyer": "images/2025-05-30-001.jpg"
     },
     {
       "anno": "2026",
@@ -84,8 +84,13 @@
       "evento": "El Imaginario de Cri Cri",
       "lugar": "Casa de la Cultura, Hidalgo, NL",
       "images": [
-        "images/20260625002.jpg"
-      ]
+        "images/20260625002.jpg",
+        "images/20260625-011.jpg",
+        "images/20260625-012.jpg",
+        "images/20260625-007.jpg",
+        "images/20260625-013.jpg"
+      ],
+      "flyer": "images/20260625-004.jpg"
     }
   ]
 }
