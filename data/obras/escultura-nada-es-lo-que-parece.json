@@ -31,10 +31,9 @@
       "lugar": "Biblioteca Universitaria Raúl Rangel Frías, Monterrey, Nuevo León",
       "images": [
         "images/escultura/003-nada-es-lo-que-parece/expos/003-2025-mx-nl-30-aniversario-de-la-biblioteca-universitaria-01.jpg",
-        "images/escultura/003-nada-es-lo-que-parece/expos/003-2025-mx-nl-30-aniversario-de-la-biblioteca-universitaria-02.jpg",
-        "images/escultura/003-nada-es-lo-que-parece/expos/003-2025-mx-nl-30-aniversario-de-la-biblioteca-universitaria-03.jpg"
+        "images/escultura/003-nada-es-lo-que-parece/expos/003-2025-mx-nl-30-aniversario-de-la-biblioteca-universitaria-02.jpg"
       ],
-      "flyer": "images/escultura/002-virgen-esperanza/expos/002-2026-mx-monterrey-exposicion-colectiva-flyer.jpg",
+      "flyer": "images/2025-11-16-000-1.jpg",
       "link": "https://www.facebook.com/watch/?v=972822488408513"
     },
     {
@@ -47,7 +46,8 @@
         "images/nada-es-lo-que-parece-005.jpg",
         "images/nada-es-lo-que-parece-004.jpg",
         "images/nada-es-lo-que-parece-014.jpg"
-      ]
+      ],
+      "flyer": "images/nada-es-lo-que-parece-29-07-2026-1.jpg"
     }
   ]
 }
