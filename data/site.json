@@ -206,7 +206,8 @@
       "date": "202511",
       "featured": false,
       "description": "Óleo.",
-      "coverImage": "images/pintura/001-nostalgia/piezas/001-202511-nostalgia.jpg"
+      "coverImage": "images/pintura/001-nostalgia/piezas/001-202511-nostalgia.jpg",
+      "obra": "data/obras/Nostalgia-.json"
     },
     {
       "title": "Ni con el Pétalo de una Rosa",
