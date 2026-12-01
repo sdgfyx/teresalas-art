@@ -5,7 +5,7 @@
   "anno": "2025",
   "compositionCaption": "Composición: Esperanza, Virgen de las madres buscadoras",
   "motivosTitle": "Exposición de Motivos",
-  "motivos": "cuando el cansancio aparece, \ncuando las noches sin dormir se acumulan, \ncuando los apoyos dejan de manifestarse, \ncuando la fortaleza empieza a fallar, \ncuando se hace evidente la necesidad de consuelo, de empatía, viene a la mente la idea de la existencia de un ser más poderoso que nosotros, alguien con quien dirigirnos, alguien piadoso que conocerá de nuestra búsqueda, alguien que escuchará y que nos proveerá de nuevo de esa fuerza que hemos perdido.",
+  "motivos": "Cuando el cansancio aparece, cuando las noches sin dormir se acumulan, cuando los apoyos dejan de manifestarse, cuando la fortaleza empieza a fallar, cuando se hace evidente la necesidad de consuelo, de empatía...\n\nviene a la mente la idea de la existencia de un ser más poderoso que nosotros, alguien con quien dirigirnos, alguien piadoso que conocerá de nuestra búsqueda, alguien que escuchará y que nos proveerá de nuevo de esa fuerza que hemos perdido.",
   "motivosCierre": "Con lo anterior en mente, nace la idea de personificar ese ente superior, Esperanza, Virgen de las Madres Buscadoras, como alguien que se encargará de brindarnos esa esperanza de que, al final, todos nos reencontraremos.",
   "piezas": [
     {
@@ -52,6 +52,19 @@
       ],
       "flyer": "images/escultura/002-virgen-esperanza/expos/002-2026-mx-monterrey-exposicion-colectiva-paisajes-flyer.jpg",
       "link": "https://www.instagram.com/reels/DUpAgtrjMmd/"
+    },
+    {
+      "anno": "2026",
+      "tipo": "Exposición",
+      "evento": "Muestra Colectiva de Escultura",
+      "lugar": "Gran Logia de Nuevo León",
+      "images": [
+        "images/esperanza-virgen-001-15-05-2026.jpg",
+        "images/esperanza-virgen-002-15-05-2026.jpg",
+        "images/esperanza-virgen-003-15-05-2026.jpg",
+        "images/inauguracion-002-15-05-2026.jpg"
+      ],
+      "flyer": "images/muestra-colectiva-de-escultura-gran-logia-de-nuevo-leon-15-05-2026.jpeg"
     }
   ]
 }
