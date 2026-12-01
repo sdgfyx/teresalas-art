@@ -22,5 +22,16 @@
         "images/visiones-000.jpg"
       ]
     }
+  ],
+  "historial": [
+    {
+      "anno": "2026",
+      "tipo": "Premio",
+      "evento": "Escencia en Diálogo 2026",
+      "lugar": "Club México Palestino Libanés",
+      "images": [
+        "images/tercer-lugar.jpeg"
+      ]
+    }
   ]
 }
