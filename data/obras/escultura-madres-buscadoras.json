@@ -76,14 +76,15 @@
     },
     {
       "anno": "2026",
-      "tipo": "Exposición",
+      "tipo": "Premio",
       "evento": "Imagen Femenina y el Tiempo 2026",
       "lugar": "Centro de Artes Contemporáneas Kyiv (ART-COMMUNE), Moscú, Russia",
       "images": [
-        "images/escultura/001-madres-buscadoras/expos/001-2026-ru-moskow-exposicion-internacional-de-arte-01.jpg",
+        "images/la-piedad-diploma-3er-lugar.jpg",
         "images/escultura/001-madres-buscadoras/expos/001-2026-ru-moskow-exposicion-internacional-de-arte-02.jpg",
-        "images/escultura/001-madres-buscadoras/expos/001-2026-ru-moskow-exposicion-internacional-de-arte-03.jpg",
-        "images/escultura/001-madres-buscadoras/expos/001-2026-ru-moskow-exposicion-internacional-de-arte-04.jpg"
+        "images/escultura/001-madres-buscadoras/expos/001-2026-ru-moskow-exposicion-internacional-de-arte-04.jpg",
+        "images/escultura/001-madres-buscadoras/expos/001-2026-ru-moskow-exposicion-internacional-de-arte-01.jpg",
+        "images/tmb-02-03-2026-007.jpg"
       ]
     },
     {
@@ -121,7 +122,7 @@
       "anno": "2026",
       "tipo": "Exposición",
       "evento": "8M",
-      "lugar": "Fundación Carol Rolland, Centro Histórico, Santiago de Querétaro",
+      "lugar": "Fundación Carol Rolland, Centro Histórico, Santiago de Querétaro, México",
       "images": [
         "images/escultura/001-madres-buscadoras/expos/001-2026-mx-queretaro-exposicion-8m-01.jpg",
         "images/escultura/001-madres-buscadoras/expos/001-2026-mx-queretaro-exposicion-8m-02.jpg",
