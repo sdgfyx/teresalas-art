@@ -3,6 +3,7 @@
   "disciplina": "Escultura",
   "tipo": "modelada a mano en barro. Base marmol",
   "anno": "2025",
+  "coverImage": "images/esperanza-virgen-frente-1.jpg",
   "compositionCaption": "Composición: Esperanza, Virgen de las madres buscadoras",
   "motivosTitle": "Exposición de Motivos",
   "motivos": "Cuando el cansancio aparece, cuando las noches sin dormir se acumulan, cuando los apoyos dejan de manifestarse, cuando la fortaleza empieza a fallar, cuando se hace evidente la necesidad de consuelo, de empatía...\n\nviene a la mente la idea de la existencia de un ser más poderoso que nosotros, alguien con quien dirigirnos, alguien piadoso que conocerá de nuestra búsqueda, alguien que escuchará y que nos proveerá de nuevo de esa fuerza que hemos perdido.",
@@ -66,6 +67,18 @@
         "images/inauguracion-002-15-05-2026.jpg"
       ],
       "flyer": "images/muestra-colectiva-de-escultura-gran-logia-de-nuevo-leon-15-05-2026.jpeg"
+    },
+    {
+      "anno": "2026",
+      "tipo": "Exposición",
+      "evento": "De Barro Somos. Memorias de la Tierra",
+      "lugar": "Museo Metropolitano de Monterrey, NL, México",
+      "images": [
+        "images/20261208-195728.jpg",
+        "images/20261208-193540-1.jpg",
+        "images/20261208-193213.jpg"
+      ],
+      "flyer": "images/messenger-creation-ac4ef038-015e-4f71-aa82-b66ed66cd488-1.jpeg"
     }
   ]
 }
