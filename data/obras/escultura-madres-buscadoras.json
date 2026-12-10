@@ -135,6 +135,18 @@
       ],
       "flyer": "images/escultura/001-madres-buscadoras/expos/001-2026-mx-queretaro-exposicion-8m-flyer.jpg",
       "link": "https://www.instagram.com/p/DWCtVcAiQD4/"
+    },
+    {
+      "anno": "2026",
+      "tipo": "Exposición",
+      "evento": "De Barro Somos. Memorias de la Tierra",
+      "lugar": "Museo Metropolitano de Monterrey, NL, México",
+      "images": [
+        "images/20261208-195720.jpg",
+        "images/20261208-193540.jpg",
+        "images/20261208-192151.jpg",
+        "images/20261208-193217.jpg"
+      ]
     }
   ]
 }
