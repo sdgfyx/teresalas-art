@@ -71,12 +71,14 @@
     {
       "anno": "2026",
       "tipo": "Exposición",
-      "evento": "De Barro Somos. Memorias de la Tierra",
+      "evento": "De Barro Somos Memorias de la Tierra",
       "lugar": "Museo Metropolitano de Monterrey, NL, México",
       "images": [
         "images/20261208-195728.jpg",
-        "images/20261208-193540-1.jpg",
-        "images/20261208-193213.jpg"
+        "images/20261208-193213.jpg",
+        "images/tere-salas-y-esperanza-la-virgen-001.jpg",
+        "images/de-barro-somos-anverso.jpg",
+        "images/de-barro-somos-reverso.jpg"
       ],
       "flyer": "images/messenger-creation-ac4ef038-015e-4f71-aa82-b66ed66cd488-1.jpeg"
     }
